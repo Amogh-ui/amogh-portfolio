@@ -561,15 +561,15 @@ a {
 
 .title-glyph {
   display: inline-block;
-  will-change: transform, opacity, filter;
   position: relative;
   z-index: 1;
+  padding: 0.2em 0.28em 0.2em 0.18em;
+  margin: -0.2em -0.28em -0.2em -0.18em;
 }
 
 .name-last .title-glyph:first-child {
-  padding-left: 0.22em;
-  padding-right: 0.5em;
-  margin-right: -0.48em;
+  margin-left: 0.04em;
+  margin-right: -0.26em;
 }
 
 .hero-bg {

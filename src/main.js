@@ -1109,7 +1109,7 @@ const setReducedMotionState = () => {
     })
   }
 
-  gsap.set(titleGlyphs, { y: 0, opacity: 1, filter: 'blur(0px)' })
+  gsap.set(titleGlyphs, { y: 0, opacity: 1, clearProps: 'filter,transform' })
   gsap.set(peripherySection, { autoAlpha: 1 })
   gsap.set(belowIntro, { autoAlpha: 1 })
   gsap.set(belowIntroCopy, { clearProps: 'opacity,filter' })
@@ -1197,7 +1197,10 @@ const runAnimation = () => {
     filter: 'blur(0px)',
     duration: 0.98,
     stagger: 0.08,
-    ease: 'power3.out'
+    ease: 'power3.out',
+    onComplete: () => {
+      gsap.set(titleGlyphs, { clearProps: 'filter,transform' })
+    }
   }, 0.18)
 
   // ─── Real progress bar driven by actual asset loading ──────────────────────
